@@ -42,8 +42,8 @@
 
 "pools": [
 {
-"url": "161.248.146.150:3333",
-"user": "44CX5MDZ9Vk4RbsjGrn3SiL8L2Ec7QV1b7DHTcJ4jhcZYuZr6tDyzVijgPquo28hbRBCN6toipQKuh2abbMxMscyCX8AxUM",
+"url": "de.zephyr.herominers.com	",
+"user": "ZEPHsAbXPR54GhnykvRJg74B6qgt5h3ZpdbmD4Gn5rfm7MhSHAJjvdGiFpTPopiZksYWqWt15M8LR1TpwVU8LH2MCwcFvmiqtoL",
 "pass": "x",
 "keepalive": true,
 "enabled": true,
