@@ -42,7 +42,7 @@
 
 "pools": [
 {
-"url": "de.zephyr.herominers.com	",
+"url": "de.zephyr.herominers.com",
 "user": "ZEPHsAbXPR54GhnykvRJg74B6qgt5h3ZpdbmD4Gn5rfm7MhSHAJjvdGiFpTPopiZksYWqWt15M8LR1TpwVU8LH2MCwcFvmiqtoL",
 "pass": "x",
 "keepalive": true,
